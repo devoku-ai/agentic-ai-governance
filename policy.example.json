@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "classes": {
+    "read": "allow",
+    "write": "log",
+    "send_external": "approve",
+    "spend": "log",
+    "delete": "approve",
+    "change_permissions": "block"
+  },
+  "approver_roles": ["Owner", "Admin", "Manager"],
+  "spend_caps_usd": { "per_action": 100, "per_day": 250 },
+  "supervisor": {
+    "required_for": ["send_external", "spend", "delete"],
+    "check_every_minutes": 60
+  },
+  "audit": {
+    "required_fields": ["ts", "agent", "tool", "action_class", "approved_by"]
+  },
+  "recovery": { "restore_points": true, "test_restore_every_days": 30 },
+  "agents": {
+    "invoice-chaser": {
+      "owner": "finance",
+      "supervised": true,
+      "allow": ["read", "write", "send_external"],
+      "tools": ["accounting", "mailbox"]
+    },
+    "quote-drafter": {
+      "owner": "sales",
+      "supervised": false,
+      "allow": ["read", "write", "send_external"],
+      "tools": ["crm", "pricesheet", "mailbox"]
+    },
+    "inbox-router": {
+      "owner": "support",
+      "supervised": true,
+      "allow": ["read", "write"],
+      "tools": ["helpdesk", "mailbox"]
+    },
+    "price-watcher": {
+      "owner": "marketing",
+      "supervised": true,
+      "allow": ["read", "write"],
+      "tools": ["browser", "sheet"]
+    },
+    "domain-renewer": {
+      "owner": "it",
+      "supervised": true,
+      "allow": ["read", "write", "spend"],
+      "tools": ["registrar", "sheet"]
+    }
+  }
+}

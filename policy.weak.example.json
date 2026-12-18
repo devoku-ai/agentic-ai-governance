@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "classes": {
+    "read": "allow",
+    "write": "allow",
+    "send_external": "allow",
+    "spend": "allow",
+    "delete": "allow"
+  },
+  "agents": {
+    "helper-one": {
+      "owner": "ops",
+      "allow": ["read", "write", "send_external", "spend", "delete"]
+    },
+    "helper-two": {
+      "allow": ["read", "write", "send_external", "spend", "delete"]
+    }
+  }
+}

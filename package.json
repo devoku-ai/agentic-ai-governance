@@ -1,0 +1,13 @@
+{
+  "name": "agentic-ai-governance",
+  "version": "1.0.0",
+  "description": "Permission policy checker and governance coverage score for AI agents. No dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test tests/",
+    "audit": "node audit.mjs policy.example.json events.example.jsonl",
+    "coverage": "node coverage.mjs policy.example.json"
+  }
+}

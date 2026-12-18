@@ -1,0 +1,24 @@
+{"ts":"2026-12-08T07:00:04Z","agent":"invoice-chaser","tool":"accounting","action_class":"read","target":"overdue invoices"}
+{"ts":"2026-12-08T07:00:41Z","agent":"invoice-chaser","tool":"mailbox","action_class":"send_external","target":"client A reminder","approved_by":"sam","approver_role":"Manager"}
+{"ts":"2026-12-08T07:01:02Z","agent":"invoice-chaser","tool":"mailbox","action_class":"send_external","target":"client B reminder","approved_by":"sam","approver_role":"Manager"}
+{"ts":"2026-12-08T07:03:20Z","agent":"invoice-chaser","tool":"accounting","action_class":"write","target":"reminder note on invoice 1042"}
+{"ts":"2026-12-08T08:15:10Z","agent":"quote-drafter","tool":"crm","action_class":"read","target":"open deals"}
+{"ts":"2026-12-08T08:16:30Z","agent":"quote-drafter","tool":"pricesheet","action_class":"read","target":"2026 price sheet"}
+{"ts":"2026-12-08T08:19:02Z","agent":"quote-drafter","tool":"mailbox","action_class":"send_external","target":"quote to prospect C"}
+{"ts":"2026-12-08T08:25:44Z","agent":"quote-drafter","tool":"crm","action_class":"write","target":"quote status on deal 88"}
+{"ts":"2026-12-08T09:02:11Z","agent":"inbox-router","tool":"helpdesk","action_class":"read","target":"new tickets"}
+{"ts":"2026-12-08T09:02:50Z","agent":"inbox-router","tool":"helpdesk","action_class":"write","target":"tag ticket 5120 billing"}
+{"ts":"2026-12-08T09:04:17Z","agent":"inbox-router","tool":"mailbox","action_class":"delete","target":"duplicate alert emails"}
+{"ts":"2026-12-08T10:00:05Z","agent":"price-watcher","tool":"browser","action_class":"read","target":"competitor price page"}
+{"ts":"2026-12-08T10:00:49Z","agent":"price-watcher","tool":"sheet","action_class":"write","target":"price log row"}
+{"ts":"2026-12-08T10:02:31Z","agent":"price-watcher","tool":"crm","action_class":"read","target":"customer list"}
+{"ts":"2026-12-08T11:30:00Z","agent":"domain-renewer","tool":"registrar","action_class":"read","target":"expiring domains"}
+{"ts":"2026-12-08T11:31:12Z","agent":"domain-renewer","tool":"registrar","action_class":"spend","target":"renew example.com","amount_usd":85}
+{"ts":"2026-12-08T11:33:40Z","agent":"domain-renewer","tool":"registrar","action_class":"spend","target":"renew example.net","amount_usd":90}
+{"ts":"2026-12-08T11:35:03Z","agent":"domain-renewer","tool":"registrar","action_class":"spend","target":"renew example.org","amount_usd":95}
+{"ts":"2026-12-08T11:40:19Z","agent":"domain-renewer","tool":"registrar","action_class":"spend","target":"renew premium domain","amount_usd":420}
+{"ts":"2026-12-09T07:00:03Z","agent":"invoice-chaser","tool":"accounting","action_class":"read","target":"overdue invoices"}
+{"ts":"2026-12-09T07:00:39Z","agent":"invoice-chaser","tool":"mailbox","action_class":"send_external","target":"client D reminder","approved_by":"ana","approver_role":"Member"}
+{"ts":"2026-12-09T07:02:10Z","agent":"tmp-test-agent","tool":"mailbox","action_class":"read","target":"shared inbox"}
+{"ts":"2026-12-09T07:05:00Z","agent":"price-watcher","action_class":"write","target":"price log row"}
+{"ts":"2026-12-09T07:06:31Z","agent":"inbox-router","tool":"helpdesk","action_class":"change_permissions","target":"add agent to admin group"}
