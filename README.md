@@ -288,6 +288,7 @@ agentic-ai-governance/
 - [ai-agent-automation](https://github.com/devoku-ai/ai-agent-automation): lint scheduled agent job specs and plan runs, skips and cost.
 - [always-on-ai-agents](https://github.com/devoku-ai/always-on-ai-agents): count the runs your laptop or VPS cost you.
 - [autonomous-ai-agents](https://github.com/devoku-ai/autonomous-ai-agents): rate which agent jobs have earned their autonomy.
+- [what-are-ai-agents](https://github.com/devoku-ai/what-are-ai-agents): explain what AI agents are and label tools as chatbot, workflow or agent.
 
 ## Contributing
 
