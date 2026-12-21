@@ -196,6 +196,12 @@ Here is how that maps onto the [agentic AI platform](https://www.devoku.com/agen
 
 Owners, Admins and Managers can open a team member's agent workspace, read only or read and write, which is what makes the first question on the list a yes. See [AI agents for teams](https://www.devoku.com/ai-agents/teams) for how roles are set up. Agents can also be watched in a live browser when a task needs a logged in site, and you can take over when a login needs a person. The [pricing page](https://www.devoku.com/pricing/) lists the plans.
 
+<p align="center">
+  <img src="assets/supervisor-report.png" alt="A chat with a supervisor agent called Price logger supervisor. It reports that three scheduled runs of the agent it watches were missed, lists the runs that were on time and the ones that were missed, and notes that its own key cannot read the Automator status directly." width="760" />
+</p>
+
+*A supervisor agent checking a test agent that runs every 10 minutes. The schedule had been stopped on purpose for a while, and the supervisor found the three missed runs from the chat history. It also reports that its own key cannot read the Automator status, which is the kind of limit a policy should set.*
+
 Devoku does not replace a policy. It gives you the places to enforce one, and this repo gives you a way to check that the policy and the log still agree. Governance tools are not legal advice and are not a compliance certificate.
 
 ## Options
