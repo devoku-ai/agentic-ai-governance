@@ -93,7 +93,7 @@ Most agentic AI governance challenges look small on the day they start. These ar
 | No undo | A bad run overwrites files and there is nothing to go back to | Recovery |
 | Approval theatre | A person clicks yes without a role that lets them decide | Approvals, with approver roles |
 
-The last row is why `audit.mjs` checks the approver's role and not only that an approval exists. For a longer look at the risk side, see [security risks of autonomous AI agents](https://www.devoku.com/blog/autonomous-ai-agent-security-risks).
+The last row is why `audit.mjs` checks the approver's role and not only that an approval exists. For how Devoku handles roles, caps and run records, see [agentic AI governance](https://www.devoku.com/agentic-ai-platform/governance/) on its site.
 
 ## Audit an action log
 
@@ -284,7 +284,7 @@ agentic-ai-governance/
 
 **Who should own the policy?** The person accountable for the work the agents do, with an IT or security owner reviewing it. In a small team that is often the same person.
 
-**How many agents are too many for one person to review?** When you cannot name what each one did yesterday from the run record, you have more than the controls support. For agencies running work for several clients, give each client's agents their own policy file. See [AI agents for agencies](https://www.devoku.com/solutions/agencies) for that setup.
+**How many agents are too many for one person to review?** When you cannot name what each one did yesterday from the run record, you have more than the controls support. For agencies running work for several clients, give each client's agents their own policy file. See [AI governance](https://www.devoku.com/agentic-ai-platform/governance/) for how Devoku sets this up for teams and agencies.
 
 **What is the minimum policy?** An owner for every agent, an allow list, an approver for anything that leaves the building or cannot be undone, and a spend cap. Add the rest as the jobs grow.
 
