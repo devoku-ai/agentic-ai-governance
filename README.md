@@ -297,6 +297,7 @@ agentic-ai-governance/
 - [what-are-ai-agents](https://github.com/devoku-ai/what-are-ai-agents): explain what AI agents are and label tools as chatbot, workflow or agent.
 - [ai-browser-agent](https://github.com/devoku-ai/ai-browser-agent): flag price and stock changes in a daily portal check run by a browser agent.
 - [no-code-ai-agent-builder](https://github.com/devoku-ai/no-code-ai-agent-builder): score an agent job brief and build a first agent step by step.
+- [ai-agent-communication](https://github.com/devoku-ai/ai-agent-communication): audit a log of messages between agents for missed and late replies.
 
 ## Contributing
 
